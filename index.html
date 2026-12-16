@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#03172f">
+<meta name="description" content="Pantanal GovTech Summit 2027 — Fórum de Inteligência Artificial, Infraestrutura Crítica e Cybersecurity no Setor Público. 20 e 21 de maio de 2027, Campo Grande–MS.">
+<title>Pantanal GovTech Summit 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#03172f;--navy2:#06264a;--blue:#0878db;--cyan:#13c8ff;--green:#75e600;--mint:#00d99a;--white:#f7fbff;--muted:#b6c9dc;--line:rgba(120,190,255,.18)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#031326;color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(2,17,36,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:900;letter-spacing:-1px;line-height:1.02;font-size:18px}.brand span{color:var(--green)}.brand small{display:block;font-size:10px;letter-spacing:2.2px;color:#b8cbe0;font-weight:600;margin-top:5px}.navlinks{display:flex;align-items:center;gap:26px;font-size:13px;color:#d8e7f6}.navlinks a:hover{color:var(--green)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:6px;background:linear-gradient(100deg,#62d900,#a0f000);color:#06172a;font-size:13px;font-weight:900;letter-spacing:.2px;box-shadow:0 8px 28px rgba(117,230,0,.18);transition:.2s}.navcta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:transparent;border:1px solid rgba(91,190,255,.55);color:#eff8ff;box-shadow:none}.menu{display:none;background:none;border:0;color:white;font-size:25px}
+.hero{position:relative;overflow:hidden;padding:76px 0 84px;background:radial-gradient(ellipse at 82% 20%,rgba(0,118,255,.3),transparent 38%),radial-gradient(ellipse at 8% 100%,rgba(0,207,155,.12),transparent 38%),linear-gradient(125deg,#03152c 0%,#04284d 55%,#03152d 100%)}
+.hero:before,.section-glow:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(0,150,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,150,255,.045) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .82fr;align-items:center;gap:58px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--green);font-size:11px;font-weight:800;letter-spacing:2.4px;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:var(--green)}h1{font-size:clamp(42px,6vw,72px);line-height:.99;letter-spacing:-3.6px;margin:20px 0 22px;font-weight:900}h1 span{color:var(--green)}.hero p{font-size:18px;line-height:1.55;color:#d3e4f5;max-width:620px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.event-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:38px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15)}.meta-item{display:flex;gap:12px;align-items:center;color:#dceafa;font-size:13px}.meta-icon{font-size:23px;color:var(--green)}.meta-item strong{display:block;color:white;font-size:15px}.poster-frame{position:relative;max-width:430px;margin:0 0 0 auto;padding:12px;border-radius:22px;background:linear-gradient(145deg,rgba(24,174,255,.75),rgba(117,230,0,.65),rgba(0,30,70,.2));box-shadow:0 28px 90px rgba(0,0,0,.48),0 0 65px rgba(0,125,255,.24);transform:rotate(1deg)}.poster-frame img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px}.poster-caption{position:absolute;bottom:-16px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#061a32;border:1px solid rgba(117,230,0,.6);padding:11px 17px;border-radius:7px;font-size:10px;letter-spacing:1.4px;font-weight:800;color:#dfffae}
+section{padding:92px 0;position:relative}.section-glow{overflow:hidden;background:linear-gradient(180deg,#041a33,#061e3a)}.section-head{max-width:740px;margin-bottom:42px}.kicker{color:var(--green);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:800}.section-head h2{font-size:clamp(30px,4vw,46px);line-height:1.12;letter-spacing:-1.7px;margin:12px 0 15px}.section-head p{color:var(--muted);font-size:16px;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-copy p{color:#c4d5e6;font-size:16px}.statbox{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{padding:24px;border:1px solid var(--line);background:rgba(7,44,79,.55);border-radius:10px}.stat strong{font-size:27px;color:var(--green);display:block}.stat span{font-size:12px;color:#c4d5e6}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.topic{padding:28px 25px;border-radius:10px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(8,48,85,.9),rgba(4,26,50,.92));min-height:220px;transition:.25s}.topic:hover{transform:translateY(-5px);border-color:rgba(117,230,0,.55)}.topic .symbol{font-size:27px;color:var(--cyan)}.topic h3{font-size:19px;margin:20px 0 8px}.topic p{color:var(--muted);font-size:13px;margin:0}.program{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.program-card{display:flex;gap:18px;align-items:flex-start;padding:24px;border:1px solid var(--line);background:rgba(7,39,71,.6);border-radius:9px}.program-num{font-size:26px;font-weight:900;color:var(--green);line-height:1}.program-card h3{margin:0 0 5px;font-size:17px}.program-card p{margin:0;color:var(--muted);font-size:13px}.callout{padding:34px;border-radius:12px;background:linear-gradient(105deg,rgba(0,103,190,.28),rgba(0,217,154,.12));border:1px solid rgba(36,170,255,.28);display:flex;justify-content:space-between;align-items:center;gap:24px}.callout h3{font-size:22px;margin:0 0 5px}.callout p{margin:0;color:var(--muted);font-size:14px}
+#inscricao{background:radial-gradient(ellipse at 90% 20%,rgba(0,122,255,.22),transparent 35%),#04182f}.form-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}.form-panel{padding:30px;background:#f5f9fd;color:#0b2038;border-radius:12px;box-shadow:0 24px 70px rgba(0,0,0,.25)}.form-panel h3{font-size:22px;margin:0 0 5px}.form-panel>p{color:#5d7187;font-size:13px;margin:0 0 22px}.field{margin-bottom:14px}.field label{display:block;font-size:11px;font-weight:800;color:#29415b;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;border:1px solid #cfdae5;background:white;border-radius:6px;padding:12px 13px;font:inherit;font-size:13px;color:#142a42;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#168be8;box-shadow:0 0 0 3px rgba(22,139,232,.12)}.field textarea{min-height:110px;resize:vertical}.form-panel button{border:0;width:100%;cursor:pointer}.fineprint{font-size:10px!important;color:#718297!important;margin:12px 0 0!important}.form-note{display:none;margin-top:12px;padding:10px;border-radius:6px;background:#e7f8e7;color:#205b22;font-size:12px}.form-note.error{background:#fff0f0;color:#8d2424}
+.sponsor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.tier{border-radius:9px;overflow:hidden;background:#0a2a4b;border:1px solid var(--line)}.tier-top{padding:22px 16px;text-align:center;font-size:16px;font-weight:900;letter-spacing:1.3px}.tier ul{list-style:none;padding:16px 18px 22px;margin:0;color:#c6d7e8;font-size:12px}.tier li{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.08)}.tier li:last-child{border:0}.tier.infinite .tier-top{background:#080b10;color:white}.tier.carbon .tier-top{background:#343b45;color:white}.tier.gold .tier-top{background:#e8bd48;color:#1c1b13}.tier.silver .tier-top{background:#c9d1da;color:#1b2733}.sponsor-bottom{margin-top:30px;text-align:center}.sponsor-bottom p{color:var(--muted);font-size:14px;margin-bottom:17px}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}.contact-info p{color:var(--muted)}.contact-chip{padding:15px 0;border-bottom:1px solid var(--line);font-size:14px}.contact-chip strong{display:block;color:var(--green);font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px}
+footer{padding:35px 0;background:#020d1b;border-top:1px solid var(--line)}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:25px}.footer-row p{font-size:11px;color:#8ea5bc;margin:0}.footer-brand{font-weight:900;font-size:15px}.footer-brand span{color:var(--green)}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;padding:22px;background:#03172f;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.navcta{display:none}.hero-grid,.about-grid,.form-layout,.contact-grid{grid-template-columns:1fr}.hero-grid{gap:40px}.poster-frame{margin:0 auto;max-width:340px}.cards{grid-template-columns:1fr}.sponsor-grid{grid-template-columns:repeat(2,1fr)}.program{grid-template-columns:1fr}.callout{align-items:flex-start;flex-direction:column}.about-grid{gap:28px}}
+@media(max-width:520px){.wrap{width:min(100% - 30px,1160px)}.hero{padding:54px 0 62px}h1{letter-spacing:-2px}.hero p{font-size:15px}.event-meta{gap:15px}.meta-item{font-size:11px}.meta-item strong{font-size:13px}section{padding:66px 0}.sponsor-grid{grid-template-columns:1fr 1fr}.tier-top{font-size:13px;padding:17px 8px}.tier ul{padding:12px;font-size:11px}.form-panel{padding:22px}.footer-row{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio">PANTANAL <span>GOVTECH</span><small>SUMMIT 2027</small></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#evento">O evento</a><a href="#temas">Temas</a><a href="#programacao">Programação</a><a href="/inscricao/">Solicitar participação</a><a href="#patrocine">Patrocine</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="navcta" href="/inscricao/">QUERO PARTICIPAR ↗</a>
+    <button class="menu" aria-label="Abrir menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="inicio">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">20 e 21 de maio · Campo Grande – MS</div>
+   <h1>O futuro do setor público começa <span>aqui.</span></h1>
+   <p>Um encontro estratégico entre lideranças públicas, especialistas e o mercado de tecnologia para discutir Inteligência Artificial, Infraestrutura Crítica e Cybersecurity.</p>
+   <div class="hero-actions"><a class="btn" href="/inscricao/">INSCREVA-SE ↗</a><a class="btn secondary" href="#patrocine">SEJA UM PATROCINADOR</a></div>
+   <div class="event-meta">
+    <div class="meta-item"><span class="meta-icon">▦</span><div>DATA<strong>20 e 21 de Maio de 2027</strong></div></div>
+    <div class="meta-item"><span class="meta-icon">⌖</span><div>LOCAL<strong>Campo Grande – MS</strong></div></div>
+   </div>
+  </div>
+  <div class="poster-frame"><img src="assets/logo-pantanal-govtech.png" alt="Logotipo Pantanal GovTech: contorno do mapa de Mato Grosso do Sul com arco circular e circuitos digitais"><div class="poster-caption">INOVAÇÃO · CONEXÃO · FUTURO</div></div>
+ </div>
+</section>
+<section id="evento" class="section-glow">
+ <div class="wrap about-grid">
+  <div class="about-copy"><div class="kicker">O encontro</div><div class="section-head"><h2>Conectando decisões, inovação e o futuro do Brasil.</h2><p>O Pantanal GovTech Summit 2027 será um espaço de diálogo e conexão entre quem lidera a transformação digital no setor público e quem desenvolve as tecnologias que impulsionam essa mudança.</p></div><p>Em Campo Grande, o encontro reunirá gestores públicos, decisores de tecnologia, magistrados, lideranças, especialistas e empresas para compartilhar experiências, debater desafios e aproximar soluções.</p></div>
+  <div class="statbox"><div class="stat"><strong>2 dias</strong><span>de conteúdo e conexões</span></div><div class="stat"><strong>3 eixos</strong><span>estratégicos de discussão</span></div><div class="stat"><strong>GovTech</strong><span>inovação no setor público</span></div><div class="stat"><strong>MS</strong><span>o Centro-Oeste como palco</span></div></div>
+ </div>
+</section>
+<section id="temas">
+ <div class="wrap"><div class="section-head"><div class="kicker">Agenda estratégica</div><h2>Três pilares para transformar o setor público.</h2><p>Debates sobre tecnologias, infraestrutura e segurança que já estão moldando a próxima geração de serviços públicos.</p></div>
+ <div class="cards">
+  <article class="topic"><div class="symbol">✳</div><h3>Inteligência Artificial</h3><p>Aplicações, governança, inovação responsável e o uso estratégico da IA na Administração Pública.</p></article>
+  <article class="topic"><div class="symbol">⌘</div><h3>Infraestrutura Crítica</h3><p>Redes, nuvem, continuidade, conectividade e a infraestrutura que sustenta os serviços essenciais.</p></article>
+  <article class="topic"><div class="symbol">⛨</div><h3>Cybersecurity</h3><p>Resiliência cibernética, proteção de dados, gestão de riscos e segurança institucional.</p></article>
+ </div></div>
+</section>
+<section id="programacao" class="section-glow">
+ <div class="wrap"><div class="section-head"><div class="kicker">Experiência do summit</div><h2>Conteúdo relevante. Conexões que geram movimento.</h2><p>A programação detalhada, os palestrantes e os horários serão divulgados em breve.</p></div>
+ <div class="program">
+  <div class="program-card"><div class="program-num">01</div><div><h3>Palestras e painéis</h3><p>Visões de futuro, experiências práticas e discussões com especialistas do setor público e da tecnologia.</p></div></div>
+  <div class="program-card"><div class="program-num">02</div><div><h3>Conexão institucional</h3><p>Relacionamento entre lideranças, gestores, decisores e profissionais de diferentes instituições.</p></div></div>
+  <div class="program-card"><div class="program-num">03</div><div><h3>Espaço de soluções</h3><p>Ambiente para conhecer tecnologias, iniciativas e soluções voltadas aos desafios da gestão pública.</p></div></div>
+  <div class="program-card"><div class="program-num">04</div><div><h3>Demonstrações e inovação</h3><p>Contato com aplicações, demonstrações e tendências em infraestrutura e segurança digital.</p></div></div>
+ </div>
+ <div class="callout" style="margin-top:30px"><div><h3>Reserve estas datas na sua agenda.</h3><p>20 e 21 de maio de 2027 · Campo Grande – Mato Grosso do Sul</p></div><a class="btn" href="/inscricao/">TENHO INTERESSE ↗</a></div>
+ </div>
+</section>
+<section id="inscricao" class="section-glow">
+ <div class="wrap"><div class="callout"><div><div class="kicker">Participação gratuita mediante aprovação</div><h3>Faça sua solicitação de participação.</h3><p>As solicitações serão avaliadas pela comissão organizadora, com retorno em até 48 horas.</p></div><a class="btn" href="/inscricao/">SOLICITAR PARTICIPAÇÃO ↗</a></div></div>
+</section>
+<section id="patrocine" class="section-glow">
+ <div class="wrap"><div class="section-head"><div class="kicker">Oportunidade de parceria</div><h2>Associe sua marca a quem constrói o futuro.</h2><p>O Pantanal GovTech Summit aproxima empresas de tecnologia dos principais decisores e lideranças do setor público. Conheça as possibilidades de participação e visibilidade institucional.</p></div>
+ <div class="sponsor-grid">
+  <div class="tier infinite"><div class="tier-top">INFINITE</div><ul><li>Posicionamento de marca premium</li><li>Visibilidade institucional ampliada</li><li>Ativações e relacionamento</li><li>Condições sob proposta</li></ul></div>
+  <div class="tier carbon"><div class="tier-top">CARBON</div><ul><li>Presença de destaque</li><li>Exposição da marca</li><li>Relacionamento com participantes</li><li>Condições sob proposta</li></ul></div>
+  <div class="tier gold"><div class="tier-top">GOLD</div><ul><li>Visibilidade de marca</li><li>Presença nos materiais</li><li>Relacionamento institucional</li><li>Condições sob proposta</li></ul></div>
+  <div class="tier silver"><div class="tier-top">SILVER</div><ul><li>Exposição institucional</li><li>Presença de marca</li><li>Conexão com o ecossistema</li><li>Condições sob proposta</li></ul></div>
+ </div>
+ <div class="sponsor-bottom"><p>Quer conhecer o plano de patrocínio e as contrapartidas disponíveis?</p><a class="btn" href="#contato">QUERO PATROCINAR ↗</a></div>
+ </div>
+</section>
+<section id="contato">
+ <div class="wrap contact-grid">
+  <div class="contact-info"><div class="kicker">Fale com a organização</div><div class="section-head"><h2>Vamos conversar?</h2><p>Entre em contato para dúvidas, parcerias, patrocínios ou informações gerais sobre o evento.</p></div><div class="contact-chip"><strong>Realização</strong>Pantanal Summit</div><div class="contact-chip"><strong>Data</strong>20 e 21 de maio de 2027</div><div class="contact-chip"><strong>Local</strong>Campo Grande – Mato Grosso do Sul</div></div>
+  <form class="form-panel" id="contactForm">
+   <h3>Envie sua mensagem</h3><p>Preencha os campos e nossa equipe poderá entrar em contato.</p>
+   <div class="field"><label for="c-nome">NOME *</label><input id="c-nome" name="nome" required placeholder="Seu nome completo"></div>
+   <div class="field"><label for="c-email">E-MAIL *</label><input id="c-email" name="email" type="email" required placeholder="Seu melhor e-mail"></div>
+   <div class="field"><label for="c-telefone">TELEFONE</label><input id="c-telefone" name="telefone" type="tel" placeholder="(67) 00000-0000"></div>
+   <div class="field"><label for="c-assunto">ASSUNTO</label><select id="c-assunto" name="assunto"><option>Informações gerais</option><option>Patrocínio</option><option>Inscrições</option><option>Imprensa / Comunicação</option><option>Outro</option></select></div>
+   <div class="field"><label for="c-mensagem">MENSAGEM *</label><textarea id="c-mensagem" name="mensagem" required placeholder="Como podemos ajudar?"></textarea></div>
+   <button class="btn" id="contactSubmit" type="submit">ENVIAR MENSAGEM ↗</button><div class="form-note" id="contato-msg" role="status" aria-live="polite"></div>
+  </form>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-row"><div><div class="footer-brand">PANTANAL <span>GOVTECH</span> SUMMIT 2027</div><p>Fórum de Inteligência Artificial, Infraestrutura Crítica e Cybersecurity no Setor Público.</p></div><p>Realização: Pantanal Summit · © 2027</p></div></footer>
+<script>
+const CONTACT_ENDPOINT='https://form.profgabrielvargas.workers.dev/';
+const contactForm=document.getElementById('contactForm');
+const contactButton=document.getElementById('contactSubmit');
+const contactNote=document.getElementById('contato-msg');
+contactForm.addEventListener('submit',async event=>{
+ event.preventDefault();
+ if(!contactForm.reportValidity())return;
+ contactButton.disabled=true;contactButton.textContent='ENVIANDO MENSAGEM…';contactNote.style.display='none';contactNote.classList.remove('error');
+ const data=Object.fromEntries(new FormData(contactForm).entries());
+ try{
+  const response=await fetch(CONTACT_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  const result=await response.json().catch(()=>({}));
+  if(!response.ok||!result.sucesso)throw new Error(result.erro||'Não foi possível enviar sua mensagem. Tente novamente.');
+  contactNote.textContent='Mensagem enviada com sucesso! Agradecemos o contato.';contactForm.reset();
+ }catch(error){contactNote.textContent=error.message||'Não foi possível enviar sua mensagem. Tente novamente.';contactNote.classList.add('error');}
+ contactNote.style.display='block';contactNote.scrollIntoView({behavior:'smooth',block:'nearest'});
+ contactButton.disabled=false;contactButton.textContent='ENVIAR MENSAGEM ↗';
+});
+document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+</script>
+</body>
+</html>
