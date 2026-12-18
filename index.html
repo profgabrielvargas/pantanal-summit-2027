@@ -1,9 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-  <link rel="apple-touch-icon" href="/favicon-180.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#03172f">
@@ -16,7 +13,7 @@
 :root{--navy:#03172f;--navy2:#06264a;--blue:#0878db;--cyan:#13c8ff;--green:#75e600;--mint:#00d99a;--white:#f7fbff;--muted:#b6c9dc;--line:rgba(120,190,255,.18)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#031326;color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
 header{position:sticky;top:0;z-index:20;background:rgba(2,17,36,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:900;letter-spacing:-1px;line-height:1.02;font-size:18px}.brand span{color:var(--green)}.brand small{display:block;font-size:10px;letter-spacing:2.2px;color:#b8cbe0;font-weight:600;margin-top:5px}.navlinks{display:flex;align-items:center;gap:26px;font-size:13px;color:#d8e7f6}.navlinks a:hover{color:var(--green)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:6px;background:linear-gradient(100deg,#62d900,#a0f000);color:#06172a;font-size:13px;font-weight:900;letter-spacing:.2px;box-shadow:0 8px 28px rgba(117,230,0,.18);transition:.2s}.navcta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:transparent;border:1px solid rgba(91,190,255,.55);color:#eff8ff;box-shadow:none}.menu{display:none;background:none;border:0;color:white;font-size:25px}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;flex:0 0 auto}.brand img{display:block;width:auto;height:62px;max-width:min(240px,38vw);object-fit:contain}.footer-brand{display:flex;align-items:center}.footer-brand img{display:block;width:auto;height:58px;max-width:220px;object-fit:contain}.navlinks{display:flex;align-items:center;gap:26px;font-size:13px;color:#d8e7f6}.navlinks a:hover{color:var(--green)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:6px;background:linear-gradient(100deg,#62d900,#a0f000);color:#06172a;font-size:13px;font-weight:900;letter-spacing:.2px;box-shadow:0 8px 28px rgba(117,230,0,.18);transition:.2s}.navcta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:transparent;border:1px solid rgba(91,190,255,.55);color:#eff8ff;box-shadow:none}.menu{display:none;background:none;border:0;color:white;font-size:25px}
 .hero{position:relative;overflow:hidden;padding:76px 0 84px;background:radial-gradient(ellipse at 82% 20%,rgba(0,118,255,.3),transparent 38%),radial-gradient(ellipse at 8% 100%,rgba(0,207,155,.12),transparent 38%),linear-gradient(125deg,#03152c 0%,#04284d 55%,#03152d 100%)}
 .hero:before,.section-glow:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(0,150,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,150,255,.045) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent)}
 .hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .82fr;align-items:center;gap:58px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--green);font-size:11px;font-weight:800;letter-spacing:2.4px;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:var(--green)}h1{font-size:clamp(42px,6vw,72px);line-height:.99;letter-spacing:-3.6px;margin:20px 0 22px;font-weight:900}h1 span{color:var(--green)}.hero p{font-size:18px;line-height:1.55;color:#d3e4f5;max-width:620px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.event-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:38px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15)}.meta-item{display:flex;gap:12px;align-items:center;color:#dceafa;font-size:13px}.meta-icon{font-size:23px;color:var(--green)}.meta-item strong{display:block;color:white;font-size:15px}.poster-frame{position:relative;max-width:430px;margin:0 0 0 auto;padding:12px;border-radius:22px;background:linear-gradient(145deg,rgba(24,174,255,.75),rgba(117,230,0,.65),rgba(0,30,70,.2));box-shadow:0 28px 90px rgba(0,0,0,.48),0 0 65px rgba(0,125,255,.24);transform:rotate(1deg)}.poster-frame img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px}.poster-caption{position:absolute;bottom:-16px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#061a32;border:1px solid rgba(117,230,0,.6);padding:11px 17px;border-radius:7px;font-size:10px;letter-spacing:1.4px;font-weight:800;color:#dfffae}
@@ -32,7 +29,7 @@ footer{padding:35px 0;background:#020d1b;border-top:1px solid var(--line)}.foote
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#inicio">PANTANAL <span>GOVTECH</span><small>SUMMIT 2027</small></a>
+    <a class="brand" href="#inicio" aria-label="Pantanal GovTech Summit 2027 - início"><img src="assets/logo-pantanal-govtech.png" alt="Pantanal GovTech Summit 2027"></a>
     <nav class="navlinks" id="navlinks">
       <a href="#evento">O evento</a><a href="#temas">Temas</a><a href="#programacao">Programação</a><a href="/inscricao/">Solicitar participação</a><a href="#patrocine">Patrocine</a><a href="#contato">Contato</a>
     </nav>
@@ -110,7 +107,7 @@ footer{padding:35px 0;background:#020d1b;border-top:1px solid var(--line)}.foote
  </div>
 </section>
 </main>
-<footer><div class="wrap footer-row"><div><div class="footer-brand">PANTANAL <span>GOVTECH</span> SUMMIT 2027</div><p>Fórum de Inteligência Artificial, Infraestrutura Crítica e Cybersecurity no Setor Público.</p></div><p>Realização: Pantanal Summit · © 2027</p></div></footer>
+<footer><div class="wrap footer-row"><div><div class="footer-brand"><img src="assets/logo-pantanal-govtech.png" alt="Pantanal GovTech Summit 2027"></div><p>Fórum de Inteligência Artificial, Infraestrutura Crítica e Cybersecurity no Setor Público.</p></div><p>Realização: Pantanal Summit · © 2027</p></div></footer>
 <script>
 const CONTACT_ENDPOINT='https://form.profgabrielvargas.workers.dev/';
 const contactForm=document.getElementById('contactForm');
